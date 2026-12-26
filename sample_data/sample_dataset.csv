@@ -1,0 +1,10 @@
+id,city,age,salary,country,churn
+1,Surat,25,30000,India,no
+2,Rajkot,31,42000,India,no
+3,Surat,,39000,India,no
+4,Vadodara,29,41000,India,no
+5,Rajkot,45,250000,India,yes
+6,Surat,38,52000,India,no
+7,,27,33000,India,no
+8,Vadodara,33,45000,India,no
+8,Vadodara,33,45000,India,no
